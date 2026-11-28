@@ -4112,7 +4112,7 @@ var DistilledCardSchema = external_exports.object({
 });
 
 // ../shared/dist/esm/typed-prompt.js
-var THREAD_WAKE_RE = /(?:^|\n)[ \t]*<wake\s+reason="/;
+var THREAD_WAKE_RE = /(?:^|\n)[ \t]*(?:@"[^"\n]*"\s+|@\S+\s+)*<wake\s+reason="/;
 var THREAD_SETUP_RE = /^(?:@"[^"\n]*"\s+|@\S+\s+)*<(?:session-context\s+nonce="|coordinator-relay>|relay\s+from=")/;
 var THREAD_MESSAGE_RE = /<message\b([^>]*)>([\s\S]*?)<\/message>/g;
 var XML_NAMED = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" };
